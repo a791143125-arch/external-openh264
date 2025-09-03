@@ -10,7 +10,7 @@ ifdef ANDROID_NDK_ROOT
 endif
 NDK_TOOLCHAIN_VERSION = clang
 NDKLEVEL = $(TARGET:android-%=%)
-SUPPORTED_NDK_RELEASES = 20 21 23
+SUPPORTED_NDK_RELEASES = 20 21 23 27
 ifeq ($(ARCH), arm)
   ifneq ($(APP_ABI), armeabi)
     CFLAGS += -march=armv7-a -mfloat-abi=softfp
